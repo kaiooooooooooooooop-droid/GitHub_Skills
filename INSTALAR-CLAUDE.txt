@@ -1,0 +1,51 @@
+COMO BAIXAR E INSTALAR A SKILL
+
+Este pacote tem instruções para instalar a Skill no Claude Code e, se
+disponível na sua conta, importar como uma Skill personalizada no Claude.
+
+A) CLAUDE CODE
+
+1. Baixe o arquivo universal-ai-skill-creator.zip.
+2. Extraia/descompacte o ZIP. Não tente instalar o ZIP fechado.
+3. Encontre a pasta universal-ai-skill-creator, que contém SKILL.md.
+4. Copie a pasta inteira para um destes locais:
+
+   Para um projeto:
+   <pasta do projeto>/.claude/skills/universal-ai-skill-creator/
+
+   Para todos os seus projetos:
+   ~/.claude/skills/universal-ai-skill-creator/
+
+   No Windows, o segundo local fica dentro da sua pasta de usuário:
+   .claude\skills\universal-ai-skill-creator\
+
+5. Se as pastas .claude ou skills não existirem, crie-as.
+6. Abra uma sessão nova do Claude Code.
+7. Peça: "Crie uma Skill para [descreva o que ela deve fazer]."
+
+Confira que o arquivo ficou neste caminho:
+.../skills/universal-ai-skill-creator/SKILL.md
+
+B) CLAUDE (SITE OU APLICATIVO)
+
+O Claude só importa uma Skill se a opção de Skills personalizadas estiver
+disponível na sua conta ou espaço de trabalho. Um ZIP enviado como mensagem
+em uma conversa não instala a Skill automaticamente.
+
+1. Baixe o arquivo universal-ai-skill-creator-claude.zip.
+2. Entre na sua conta Claude.
+3. Abra as configurações e procure a área "Skills" ou "Capacidades".
+4. Se houver uma opção para adicionar/enviar uma Skill, envie esse ZIP e
+   siga as instruções mostradas na tela.
+5. Ative a Skill, se a tela pedir, e comece uma nova conversa.
+6. Experimente: "Crie uma Skill para [descreva o que ela deve fazer]."
+
+Os nomes dos menus e a disponibilidade podem variar conforme a versão,
+plano ou configurações da conta. Se não existir a opção de adicionar Skills,
+use o Claude Code seguindo a seção A; não basta anexar o ZIP ao chat.
+
+O QUE VEM NO PACOTE
+
+SKILL.md                 Instruções principais da Skill.
+templates/skill-template.md  Modelo opcional para criar outras Skills.
+README.md                Informações adicionais.
